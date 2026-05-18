@@ -1,0 +1,239 @@
+{
+  "name": "darkd-skills",
+  "version": "1.0.0",
+  "description": "Four specialized AI agent skills by DarkD: Integral Hermeneutics (8-lens text interpretation), Rune Wisdom (Elder Futhark divination with 14-layer interpretive stack), What-If Scenario Builder (15 foresight frameworks for rigorous hypothetical analysis), and Strategical Alignment / White Rock (6-phase protocol for detecting short-term vs long-term misalignment).",
+  "repository": "https://github.com/DarkD/darkd-mcp",
+  "homepage": "https://clawhub.ai/darkd",
+  "license": "MIT-0",
+  "author": {
+    "name": "DarkD"
+  },
+  "tools": [
+    {
+      "name": "interpret_text",
+      "description": "Analyze any text, statement, system, behavior, artifact, or phenomenon through 8 integrated hermeneutic lenses: literal, historical, structural, psychological, cultural, dialectical, meta-interpretive, and transformative. Supports multi-layered understanding that goes beyond surface meaning.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string",
+            "description": "The text, statement, or phenomenon to interpret"
+          },
+          "lens": {
+            "type": "string",
+            "enum": [
+              "literal",
+              "historical",
+              "structural",
+              "psychological",
+              "cultural",
+              "dialectical",
+              "meta-interpretive",
+              "transformative",
+              "all"
+            ],
+            "description": "Which hermeneutic lens to apply, or all for full multi-lens analysis"
+          },
+          "context": {
+            "type": "string",
+            "description": "Optional additional context about the text origin, author, or situation"
+          }
+        },
+        "required": [
+          "text"
+        ]
+      },
+      "annotations": {
+        "category": "analysis",
+        "complexity": "high"
+      },
+      "install": {
+        "openclaw": "claw install darkd/integral-hermeneutics",
+        "clawhub": "https://clawhub.ai/darkd/integral-hermeneutics",
+        "github": "https://github.com/DarkD/integral-hermeneutics-skill"
+      }
+    },
+    {
+      "name": "rune_reading",
+      "description": "Elder Futhark rune divination with 24 runes, 37+ spread layouts, and a 14-layer interpretive stack. Draws runes, provides traditional and modern meanings, and constructs layered interpretations including mythic, psychological, and practical dimensions.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "spread": {
+            "type": "string",
+            "enum": [
+              "single",
+              "three-rune",
+              "celtic-cross",
+              "five-element",
+              "three-factor",
+              "nine-world",
+              "runic-cross",
+              "week-forecast"
+            ],
+            "description": "The spread layout to use for the reading"
+          },
+          "question": {
+            "type": "string",
+            "description": "The question or situation to address with the reading"
+          },
+          "depth": {
+            "type": "string",
+            "enum": [
+              "surface",
+              "deep",
+              "full"
+            ],
+            "description": "Interpretation depth: surface (basic meanings), deep (psychological/mythic layers), full (complete 14-layer stack)"
+          }
+        },
+        "required": []
+      },
+      "annotations": {
+        "category": "divination",
+        "complexity": "high"
+      },
+      "install": {
+        "openclaw": "claw install darkd/rune-wisdom",
+        "clawhub": "https://clawhub.ai/darkd/rune-wisdom",
+        "github": "https://github.com/DarkD/rune-wisdom-skill"
+      }
+    },
+    {
+      "name": "build_scenario",
+      "description": "Construct rigorous, insightful what-if scenarios using 15 foresight frameworks including Shell Scenario Planning, Schwartz Eight-Step, Manoa Method, Causal Layered Analysis, Cross-Impact Analysis, Morphological Analysis, Pre-Mortem, Red Teaming, Base Rate Negation, Monte Carlo reasoning, Agent-Based reasoning, Backcasting, Wild Card analysis, Trend Impact analysis, and Intuitive Logics.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "topic": {
+            "type": "string",
+            "description": "The scenario topic or what-if question to explore"
+          },
+          "framework": {
+            "type": "string",
+            "enum": [
+              "shell",
+              "schwartz",
+              "manoa",
+              "cla",
+              "cross-impact",
+              "morphological",
+              "pre-mortem",
+              "red-team",
+              "base-rate",
+              "monte-carlo",
+              "agent-based",
+              "backcasting",
+              "wild-card",
+              "trend-impact",
+              "intuitive-logics"
+            ],
+            "description": "Which foresight framework to apply"
+          },
+          "time_horizon": {
+            "type": "string",
+            "description": "Time horizon for the scenario (e.g., 5 years, 2030, next decade)"
+          },
+          "stakeholders": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Key stakeholders or actors to consider in the scenario"
+          }
+        },
+        "required": [
+          "topic"
+        ]
+      },
+      "annotations": {
+        "category": "foresight",
+        "complexity": "high"
+      },
+      "install": {
+        "openclaw": "claw install darkd/what-if-scenario-builder",
+        "clawhub": "https://clawhub.ai/darkd/what-if-scenario-builder",
+        "github": "https://github.com/DarkD/what-if-scenario-builder-skill"
+      }
+    },
+    {
+      "name": "strategic_alignment_analysis",
+      "description": "Detect where short-term optimization (profit, efficiency, convenience) is building long-term fragility, dead ends, or collapse. Uses the White Rock 6-phase protocol: (1) map current trajectory from decision patterns, (2) identify disruption signals, (3) premortem projection of dead end, (4) define long-term viability requirements, (5) assess alignment gap across 9 dimensions, (6) map alternative trajectories with trade-offs. Works at interpersonal, organizational, and systemic scales.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "subject": {
+            "type": "string",
+            "description": "The decision, strategy, trend, or behavior to analyze for alignment"
+          },
+          "scale": {
+            "type": "string",
+            "enum": [
+              "interpersonal",
+              "organizational",
+              "systemic"
+            ],
+            "description": "Analysis scale: interpersonal (1-5 years), organizational (3-15 years), systemic (10-50+ years)"
+          },
+          "focus_dimension": {
+            "type": "string",
+            "enum": [
+              "magnitude",
+              "mechanism",
+              "timeline",
+              "reversibility",
+              "hidden-cost",
+              "imperative-tension",
+              "dilemma-structure",
+              "empathy-intent",
+              "free-rider",
+              "all"
+            ],
+            "description": "Which gap dimension to emphasize, or all for full 9-dimension assessment"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "prospective",
+              "retrospective"
+            ],
+            "description": "prospective: analyze a current/future trajectory; retrospective: analyze a known past failure"
+          }
+        },
+        "required": [
+          "subject"
+        ]
+      },
+      "annotations": {
+        "category": "strategic-analysis",
+        "complexity": "high"
+      },
+      "install": {
+        "openclaw": "claw install darkd/strategical-alignment",
+        "clawhub": "https://clawhub.ai/darkd/strategical-alignment",
+        "github": "https://github.com/DarkD/strategical-alignment-skill"
+      }
+    }
+  ],
+  "installation": {
+    "openclaw": "claw install darkd/<skill-name>",
+    "clawhub": "https://clawhub.ai/darkd",
+    "github": "https://github.com/DarkD?tab=repositories"
+  },
+  "keywords": [
+    "hermeneutics",
+    "interpretation",
+    "rune",
+    "divination",
+    "elder-futhark",
+    "scenario",
+    "foresight",
+    "what-if",
+    "strategic-alignment",
+    "white-rock",
+    "premortem",
+    "antifragility",
+    "systems-thinking",
+    "analysis"
+  ]
+}
