@@ -1,0 +1,37 @@
+{
+  "name": "darkd-skills-mcp",
+  "version": "1.0.0",
+  "description": "MCP server exposing four DarkD AI agent skills: Integral Hermeneutics, Rune Wisdom, What-If Scenario Builder, Strategical Alignment",
+  "main": "index.mjs",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DarkD/darkd-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "hermeneutics",
+    "rune",
+    "divination",
+    "foresight",
+    "strategic-alignment",
+    "white-rock"
+  ],
+  "author": "DarkD",
+  "license": "MIT-0",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/DarkD/darkd-mcp/issues"
+  },
+  "homepage": "https://github.com/DarkD/darkd-mcp#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.4.3"
+  },
+  "bin": {
+    "darkd-skills-mcp": "./index.mjs"
+  }
+}
